@@ -4,8 +4,6 @@ An immersive audio visualizer that reacts to music in real-time using the WebAud
 
 **[Live Demo →](https://dprrwt.github.io/audio-visualizer)**
 
-![Audio Visualizer](https://via.placeholder.com/800x400/0a0a0f/6366f1?text=Audio+Visualizer)
-
 ## Features
 
 - 🎤 **Microphone input** — Visualize ambient sound
