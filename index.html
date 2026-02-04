@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Visualizer | dprrwt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  
+  <!-- Controls -->
+  <div class="controls" id="controls">
+    <div class="controls-header">
+      <h1>🎵 Audio Visualizer</h1>
+      <p>by dprrwt</p>
+    </div>
+    
+    <div class="control-group">
+      <label>Source</label>
+      <div class="source-buttons">
+        <button id="btn-file" class="active">📁 File</button>
+        <button id="btn-mic">🎤 Mic</button>
+      </div>
+    </div>
+    
+    <div class="control-group" id="file-input-group">
+      <label for="audio-file">Upload Audio</label>
+      <input type="file" id="audio-file" accept="audio/*">
+    </div>
+    
+    <div class="control-group">
+      <label>Visualization Mode</label>
+      <select id="mode-select">
+        <option value="bars">Bars</option>
+        <option value="wave">Wave</option>
+        <option value="radial">Radial</option>
+        <option value="particles">Particles</option>
+      </select>
+    </div>
+    
+    <div class="control-group">
+      <label>Color Theme</label>
+      <select id="theme-select">
+        <option value="neon">Neon</option>
+        <option value="sunset">Sunset</option>
+        <option value="ocean">Ocean</option>
+        <option value="fire">Fire</option>
+        <option value="mono">Mono</option>
+      </select>
+    </div>
+    
+    <div class="control-group">
+      <label>Sensitivity</label>
+      <input type="range" id="sensitivity" min="0.5" max="2" step="0.1" value="1">
+    </div>
+    
+    <div class="shortcuts">
+      <p><kbd>Space</kbd> Play/Pause</p>
+      <p><kbd>H</kbd> Hide Controls</p>
+      <p><kbd>F</kbd> Fullscreen</p>
+      <p><kbd>1-4</kbd> Switch Mode</p>
+    </div>
+  </div>
+  
+  <!-- Hidden audio element -->
+  <audio id="audio" crossorigin="anonymous"></audio>
+  
+  <script src="src/utils.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/visualizer.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
